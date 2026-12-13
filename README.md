@@ -1,6 +1,6 @@
-# OnnxModelRuntime.NET
+# ModelRuntime.NET
 
-**OnnxModelRuntime.NET** is a reusable .NET 10 runtime for hosting ONNX model sessions behind a bounded request queue with explicit concurrency control, least-loaded scheduling, per-instance failure isolation, automatic recovery, diagnostics, and Native AOT support.
+**ModelRuntime.NET** is a reusable .NET 10 runtime for hosting ONNX model sessions behind a bounded request queue with explicit concurrency control, least-loaded scheduling, per-instance failure isolation, automatic recovery, diagnostics, and Native AOT support.
 
 It solves the infrastructure problem around inference without deciding what a model *means*.
 
