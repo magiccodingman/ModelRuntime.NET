@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <PackageId>OnnxModelRuntime.NET</PackageId>
+    <PackageId>ModelRuntime.NET</PackageId>
     <Description>Reusable ONNX Runtime model hosting, bounded queueing, concurrency, load balancing, failure isolation, and recovery for .NET.</Description>
     <PackageTags>onnx;runtime;inference;machine-learning;ai;native-aot</PackageTags>
     <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>

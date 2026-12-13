@@ -1,6 +1,6 @@
-# OnnxModelRuntime.NET
+# ModelRuntime.NET
 
-**OnnxModelRuntime.NET** is a reusable .NET 10 runtime for hosting ONNX model sessions behind a bounded request queue with explicit concurrency control, least-loaded scheduling, per-instance failure isolation, automatic recovery, diagnostics, and Native AOT support.
+**ModelRuntime.NET** is a reusable .NET 10 runtime for hosting ONNX model sessions behind a bounded request queue with explicit concurrency control, least-loaded scheduling, per-instance failure isolation, automatic recovery, diagnostics, and Native AOT support.
 
 It solves the infrastructure problem around inference without deciding what a model *means*.
 
@@ -29,7 +29,7 @@ The consumer owns:
 ## Install
 
 ```bash
-dotnet add package OnnxModelRuntime.NET
+dotnet add package ModelRuntime.NET
 ```
 
 The managed package targets **.NET 10**, enables nullable reference types and deterministic builds, and declares `IsAotCompatible=true`.
@@ -312,7 +312,7 @@ For example, `OnnxTextEmbeddings.Native` defines an embedding-specific C API whi
 
 `OnnxTextEmbeddings.NET` now consumes this runtime for session orchestration, while retaining its tokenizer, chunker, model-artifact adapter, vectors, semantic search, database integration, and public embedding APIs.
 
-Its embedding-specific ONNX adapter validates expected inputs, constructs tensors, pools model output, and normalizes vectors. `OnnxModelRuntime.NET` owns sessions, model copies, queueing, concurrency, scheduling, health, recovery, retries, disposal, and diagnostics.
+Its embedding-specific ONNX adapter validates expected inputs, constructs tensors, pools model output, and normalizes vectors. `ModelRuntime.NET` owns sessions, model copies, queueing, concurrency, scheduling, health, recovery, retries, disposal, and diagnostics.
 
 The option names deliberately map cleanly: `ModelInstanceCount`, `ThreadsPerModel`, `MaximumAutoThreadsPerModel`, `ConcurrentRequestsPerModel`, and `QueueCapacity`.
 
@@ -343,3 +343,7 @@ Merges to `release` use `.github/workflows/publish-nuget.yml`. Package-affecting
 ## License
 
 Apache-2.0.
+
+## Package migration
+
+Replace the NuGet reference to `OnnxModelRuntime.NET` with `ModelRuntime.NET`. Existing `OnnxModelRuntime` namespaces and managed/native API names remain compatible. Remove the old package reference before adding the replacement to avoid loading duplicate assemblies.
