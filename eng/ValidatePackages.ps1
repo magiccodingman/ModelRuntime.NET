@@ -4,8 +4,8 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$package = Join-Path $Directory "OnnxModelRuntime.NET.$Version.nupkg"
-$symbols = Join-Path $Directory "OnnxModelRuntime.NET.$Version.snupkg"
+$package = Join-Path $Directory "ModelRuntime.NET.$Version.nupkg"
+$symbols = Join-Path $Directory "ModelRuntime.NET.$Version.snupkg"
 if (-not (Test-Path $package)) { throw "Expected package was not produced: $package" }
 if (-not (Test-Path $symbols)) { throw "Expected symbol package was not produced: $symbols" }
 
@@ -27,7 +27,7 @@ try {
     if (-not $nuspec) { throw 'Package nuspec is missing.' }
     [xml]$xml = Get-Content $nuspec.FullName -Raw
     $metadata = $xml.package.metadata
-    if ([string]$metadata.id -ne 'OnnxModelRuntime.NET') { throw "Unexpected package id '$($metadata.id)'." }
+    if ([string]$metadata.id -ne 'ModelRuntime.NET') { throw "Unexpected package id '$($metadata.id)'." }
     if ([string]$metadata.version -ne $Version) { throw "Unexpected package version '$($metadata.version)'." }
     if (-not $metadata.license) { throw 'Package is missing license metadata.' }
     if (-not $metadata.repository) { throw 'Package is missing repository metadata.' }
@@ -42,4 +42,4 @@ try {
     Remove-Item $temp -Recurse -Force -ErrorAction SilentlyContinue
 }
 
-Write-Host "Validated OnnxModelRuntime.NET $Version package contents."
+Write-Host "Validated ModelRuntime.NET $Version package contents."

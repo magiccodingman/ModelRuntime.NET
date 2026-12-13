@@ -3,6 +3,6 @@
   "defaultIncrement": "patch",
   "tagPrefix": "v",
   "packageIds": [
-    "OnnxModelRuntime.NET"
+    "ModelRuntime.NET"
   ]
 }

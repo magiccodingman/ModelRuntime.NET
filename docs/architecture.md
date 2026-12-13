@@ -2,7 +2,7 @@
 
 ## Purpose
 
-`OnnxModelRuntime.NET` is an execution-orchestration library. Its job is to keep executable ONNX model instances healthy and feed them work safely under concurrency. It deliberately stops at the boundary where model semantics begin.
+`ModelRuntime.NET` is an execution-orchestration library. Its job is to keep executable ONNX model instances healthy and feed them work safely under concurrency. It deliberately stops at the boundary where model semantics begin.
 
 The runtime answers questions such as:
 

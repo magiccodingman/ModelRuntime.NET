@@ -56,7 +56,7 @@ new OnnxModelRuntime<TokenizedModelInput, float[]>(
 
 The existing embedding inference controls map directly:
 
-| OnnxTextEmbeddings.NET | OnnxModelRuntime.NET |
+| OnnxTextEmbeddings.NET | ModelRuntime.NET |
 |---|---|
 | `ModelInstanceCount` | `ModelInstanceCount` |
 | `ThreadsPerModel` | `ThreadsPerModel` |
